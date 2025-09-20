@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Story of Prophet Nūh (AS)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>🌊 Prophet Nūh (AS) and the Ark</h1>
+  </header>
+
+  <main>
+    <section class="story">
+      <img src="assets/nooh.jpg" alt="Ark of Prophet Nūh">
+      <p>
+        Allah commanded Prophet Nūh (AS) to build a great Ark.  
+        He warned his people, but most did not listen.  
+        When the flood came, the Ark saved those who believed in Allah.  
+      </p>
+
+      <!-- Audio Player -->
+      <audio controls>
+        <source src="assets/nooh.mp3" type="audio/mpeg">
+        Your browser does not support audio playback.
+      </audio>
+    </section>
+
+    <!-- Quiz Section -->
+    <section class="quiz">
+      <h2>🧩 Quick Quiz</h2>
+      <p>Who told Prophet Nūh (AS) to build the Ark?</p>
+      <button onclick="checkAnswer('wrong')">People</button>
+      <button onclick="checkAnswer('wrong')">Angels</button>
+      <button onclick="checkAnswer('correct')">Allah</button>
+      <p id="quiz-result"></p>
+    </section>
+
+    <a href="index.html" class="back-btn">⬅ Back to Stories</a>
+  </main>
+</body>
+</html>
